@@ -47,7 +47,7 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "9858a2879fe45dfe99cec32dc8675fb608a238da",
+      "commit": "c9d9c21db87a74ae69ae6392c6f522a68ce76c98",
       "count": 332
     },
     {
@@ -55,14 +55,14 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "6a0ccb03d11ba731135680ca82ab4882d71c029b",
+      "commit": "29dd5b166a9d4943e970c4128157a8bf7a9ba9f4",
       "count": 206
     },
     {
       "repo": "litlfred/folio-assistant-sci",
       "state": "no-store",
       "branch": "main",
-      "commit": "9343649909f21cff8880272ce65b0911d07bb6c0",
+      "commit": "31cb0cb90d844aec70316dffd775af949a0ad7fe",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
