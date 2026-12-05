@@ -14,14 +14,14 @@
       "state": "ok",
       "branch": "cat/cat-harness/beans",
       "path": "beans/defs",
-      "commit": "1b413b4057ee15d16884ca1bc2a7eb4c96390636",
-      "count": 1734
+      "commit": "65ef6183a36e53864638df85f805b9fb8adf6de3",
+      "count": 1762
     },
     {
       "repo": "litlfred/bootstrap",
       "state": "no-store",
       "branch": "main",
-      "commit": "417192bef3ca2b9d6f3481b41c39f1f747cae57f",
+      "commit": "c9be9e650d45dfc779d8dff2738ce6d40d2d2f6c",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -29,7 +29,7 @@
       "repo": "litlfred/bootstrap-tools",
       "state": "no-store",
       "branch": "main",
-      "commit": "979b33c8ec50d1d1150b22a3ad44a9c343fb9761",
+      "commit": "263a19fa930f0e9a8d41e8e9020aa9a9806aab8b",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -47,7 +47,7 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "beae2524734a44e05dd7f9285004425060f0683c",
+      "commit": "1190635e8ee6de1d4c45c6d8aba57e6547214a10",
       "count": 332
     },
     {
@@ -55,14 +55,14 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "791449eff4e8d7927e67c23b1e78a0d1e9401bfc",
+      "commit": "a8b9fad8a7b3caf2803cbffb2fd5aa46a4eb172d",
       "count": 206
     },
     {
       "repo": "litlfred/folio-assistant-sci",
       "state": "no-store",
       "branch": "main",
-      "commit": "ba81ad031994e5d0170aa077df79d8cb37913eb7",
+      "commit": "658cb6c76e46d30c6297a9a4de1e6b2122cd41c3",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -70,7 +70,7 @@
       "repo": "litlfred/fhir-harness",
       "state": "no-store",
       "branch": "main",
-      "commit": "c58d29582aa06ffcebf19b6eda9a2778ceaaa088",
+      "commit": "4ff415abed5cdb7168631b38505e74f01b0d5d28",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -25108,6 +25108,40 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-2bs2",
+      "title": "Audit every process against req:propose-and-cull",
+      "status": "todo",
+      "type": "task",
+      "priority": "high",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-2bs2--audit-every-process-against-req-propose-and-cull.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-2cyi",
+      "title": "Triage the 208 existing check:chunk-capacity findings in cat-harness skills and docs",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-2cyi--triage-the-208-existing-check-chunk-capacity-findings-in-cat.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-2lfx",
       "title": "Provenance footer and audit-coverage page on every document page",
       "status": "completed",
@@ -25227,6 +25261,40 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-5bz5",
+      "title": "Literature follow-ups: process vs outcome verification, SPC limits, assurance cases",
+      "status": "todo",
+      "type": "task",
+      "priority": "low",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-5bz5--literature-follow-ups-process-vs-outcome-verification-spc-li.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-5xly",
+      "title": "Sparkline / word-sized trend component for status tables and tiles",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-5xly--sparkline-word-sized-trend-component-for-status-tables-and-t.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-65aj",
       "title": "Paste Stub.gs into each review log",
       "status": "todo",
@@ -25328,6 +25396,23 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-6ldt",
+      "title": "Extend check:chunk-capacity to rendered HTML: navbars, menus, TOCs and QA tables",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-6ldt--extend-check-chunk-capacity-to-rendered-html-navbars-menus-t.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-70hd",
       "title": "cat-harness-file checks run only in the repo that commits the files (owner ruling 2026-11-05)",
       "status": "completed",
@@ -25405,6 +25490,56 @@
       "archived": false,
       "updated_at": "2026-11-02T11:02:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-8bm7--fhir-harness-main-finish-one-green-run.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-8hsl",
+      "title": "Icon familiarity and colour-coding rules in theme-ui-review",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-8hsl--icon-familiarity-and-colour-coding-rules-in-theme-ui-review.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-8wo5",
+      "title": "Propose, then cull: make every harness process conform to req:propose-and-cull",
+      "status": "todo",
+      "type": "epic",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-8wo5--propose-then-cull-make-every-harness-process-conform-to-req.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-8y8k",
+      "title": "Blind round trip: criteria and dispatch for code and narrative",
+      "status": "todo",
+      "type": "feature",
+      "priority": "high",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-8y8k--blind-round-trip-criteria-and-dispatch-for-code-and-narrativ.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -25529,6 +25664,23 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-akz1",
+      "title": "Licence follow-up: confirm Rougier (PLOS), Trapp (CC BY 4.0) and the UW curriculum, and hold the full text if open",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-akz1--licence-follow-up-confirm-rougier-plos-trapp-cc-by-4-0-and-t.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-amom",
       "title": "MODE: test/swarm — a stack of models over shared or independent work queues",
       "status": "todo",
@@ -25609,6 +25761,23 @@
       "archived": false,
       "updated_at": "2026-11-08T07:17:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-ay33--ci-image-prepared-container-image-replaces-per-job.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-bf5a",
+      "title": "Skill routing: record the skill chosen outside a process",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-bf5a--skill-routing-record-the-skill-chosen-outside-a-process.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26051,6 +26220,23 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-gg1j",
+      "title": "Navbar stability gate: never reorder persistent navigation by frequency",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-gg1j--navbar-stability-gate-never-reorder-persistent-navigation-by.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-gm5f",
       "title": "Fix gate failures on platform mains (2026-11-14): five new gates on smart-immunizations#145",
       "status": "completed",
@@ -26067,6 +26253,40 @@
       "archived": false,
       "updated_at": "2026-11-16T08:45:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-gm5f--fix-gate-failures-on-platform-mains-2026-11-14.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-gux6",
+      "title": "Library: ingest the propose-then-cull sources",
+      "status": "todo",
+      "type": "task",
+      "priority": "low",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-gux6--library-ingest-the-propose-then-cull-sources.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-gwm4",
+      "title": "wireframe-design-review BPMN: explicit 'Show candidates in the conversation' task before Call_Choose",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-gwm4--wireframe-design-review-bpmn-explicit-show-candidates-in-the.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26174,6 +26394,23 @@
       "archived": false,
       "updated_at": "2026-11-01T21:00:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-i15r--merge-main-ran-pr-branch-scripts-while-holding-the-bot-token.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-igt9",
+      "title": "Chart lint: flag >5 categorical series, detached legends, stacked areas used for comparison",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-igt9--chart-lint-flag-5-categorical-series-detached-legends-stacke.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26293,6 +26530,23 @@
       "archived": false,
       "updated_at": "2026-11-12T09:58:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-k6dz--split-oversized-bpmn-diagrams.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-k7rq",
+      "title": "Wire chunk-capacity into the BPMN tasks that group, compare or report",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:15:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-k7rq--wire-chunk-capacity-into-the-bpmn-tasks-that-group-compare-or-report.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26465,6 +26719,56 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-mp93",
+      "title": "Wireframe review: show the candidates before choosing; link to before-after-preview",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-mp93--wireframe-review-show-the-candidates-before-choosing-link-to.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-mpi3",
+      "title": "Chunk capacity: follow-up skills, tools and gates from the Miller / Cowan / graphical-perception sources",
+      "status": "todo",
+      "type": "epic",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-mpi3--chunk-capacity-follow-up-skills-tools-and-gates-from-the-mil.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-n1zq",
+      "title": "Clutter metric (feature congestion) for rendered pages: research spike",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-n1zq--clutter-metric-feature-congestion-for-rendered-pages-researc.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-n6ny",
       "title": "Project memory: owner rules, facts, to-dos, cards and threads (read first)",
       "status": "in-progress",
@@ -26502,6 +26806,23 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-ner6",
+      "title": "Skill routing: a \"which skill applies?\" lookup tool",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-ner6--skill-routing-a-which-skill-applies-lookup-tool.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-nikw",
       "title": "regen-writers.test.ts reads cat-harness/docs/assets/img/workflows, which cat-harness main no longer commits",
       "status": "completed",
@@ -26514,6 +26835,23 @@
       "archived": false,
       "updated_at": "2026-11-05T18:33:16Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-nikw--regen-writerstestts-reads-cat-harnessdocsassetsimg.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-njpy",
+      "title": "Gate: a CRDM proposal with wireframes must record chosen.shown before Phase 6",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-njpy--gate-a-crdm-proposal-with-wireframes-must-record-chosen-show.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26578,6 +26916,23 @@
       "archived": false,
       "updated_at": "2026-11-02T07:55:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-o161--harness-drain-take-over-stalled-prs.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-o2dj",
+      "title": "Skill routing: routingPatterns is declared and read by nothing",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-o2dj--skill-routing-routingpatterns-is-declared-and-read-by-nothin.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26746,6 +27101,23 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-pw6c",
+      "title": "QA-report page pattern: grouped checks, common-scale summary rows, delta since last run",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-pw6c--qa-report-page-pattern-grouped-checks-common-scale-summary-r.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-qc15",
       "title": "qou coordinator handover 2026-11-15 (tracker qou#7735)",
       "status": "in-progress",
@@ -26910,6 +27282,23 @@
       "archived": false,
       "updated_at": "2026-11-12T14:11:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-sdd0--check-the-onboarding-game-page-loads-after-the-sma.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-sou2",
+      "title": "Group the ui-core skill list (23) into 3–5 named groups with when-to-use triggers",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-sou2--group-the-ui-core-skill-list-23-into-3-5-named-groups-with-w.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -27104,6 +27493,23 @@
       "archived": false,
       "updated_at": "2026-11-21T16:30:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-untm--unterm-official-un-terminology-as-translation-candid.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-uxdc",
+      "title": "Skill routing: check every request class reaches a process or a skill",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-uxdc--skill-routing-check-every-request-class-reaches-a-process-or.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -27330,6 +27736,23 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-x9fo",
+      "title": "Skill routing: check that no two skills claim the same trigger",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-x9fo--skill-routing-check-that-no-two-skills-claim-the-same-trigge.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-xaa8",
       "title": "CI speed II (g): owner decision: move the repo under a free GitHub organization for the real merge queue",
       "status": "todo",
@@ -27344,6 +27767,23 @@
       "archived": false,
       "updated_at": "2026-11-05T11:30:23Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-xaa8--ci-speed-ii-g-owner-decision-move-the-repo-under-a.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-xcgp",
+      "title": "Gate: same mechanical QA at every boundary (agent, human, merge, publish)",
+      "status": "todo",
+      "type": "feature",
+      "priority": "high",
+      "parent": "folio-assistant-8wo5",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "propose-then-cull"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-xcgp--gate-same-mechanical-qa-at-every-boundary-agent-human-merge.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -27445,6 +27885,40 @@
       "archived": false,
       "updated_at": "2026-11-01T21:00:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-ytsf--build-ig-indexes-instance-name-into-shell-and-rm-rf.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-yu7c",
+      "title": "Classification breadth gate for KG and JSON: skill manifests, concern groups, library groups",
+      "status": "todo",
+      "type": "feature",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-yu7c--classification-breadth-gate-for-kg-and-json-skill-manifests-.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-zoxb",
+      "title": "referenced.json: add a web-publication source variant",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "parent": "folio-assistant-mpi3",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "chunk-capacity"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-04T08:10:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-zoxb--referenced-json-add-a-web-publication-source-variant.md"
     },
     {
       "repo": "litlfred/cat-harness",

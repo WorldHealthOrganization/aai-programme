@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "summary": {
     "bean-done": 1,
     "bean-scrapped": 0,
@@ -7,7 +7,7 @@
     "broken-link": 0,
     "orphaned": 0,
     "bean-changed": 13,
-    "untriaged": 39
+    "untriaged": 67
   },
   "findings": [
     {
@@ -106,6 +106,26 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-2bs2",
+      "detail": "litlfred/folio-assistant: Audit every process against req:propose-and-cull"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-2cyi",
+      "detail": "litlfred/folio-assistant: Triage the 208 existing check:chunk-capacity findings in cat-harness skills and docs"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-5bz5",
+      "detail": "litlfred/folio-assistant: Literature follow-ups: process vs outcome verification, SPC limits, assurance cases"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-5xly",
+      "detail": "litlfred/folio-assistant: Sparkline / word-sized trend component for status tables and tiles"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-65aj",
       "detail": "litlfred/folio-assistant: Paste Stub.gs into each review log"
     },
@@ -116,6 +136,26 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-6ldt",
+      "detail": "litlfred/folio-assistant: Extend check:chunk-capacity to rendered HTML: navbars, menus, TOCs and QA tables"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-8hsl",
+      "detail": "litlfred/folio-assistant: Icon familiarity and colour-coding rules in theme-ui-review"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-8wo5",
+      "detail": "litlfred/folio-assistant: Propose, then cull: make every harness process conform to req:propose-and-cull"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-8y8k",
+      "detail": "litlfred/folio-assistant: Blind round trip: criteria and dispatch for code and narrative"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-95e7",
       "detail": "litlfred/folio-assistant: smart-base: move skill/tool source out of .github/ and the root dirs into the KG subgraphs; .github/ keeps only generated links"
     },
@@ -123,6 +163,16 @@
       "kind": "untriaged",
       "bean": "folio-assistant-98p4",
       "detail": "litlfred/folio-assistant: Owner to-do: per IG repo, Allow auto-merge + REPIN_TOKEN secret"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-akz1",
+      "detail": "litlfred/folio-assistant: Licence follow-up: confirm Rougier (PLOS), Trapp (CC BY 4.0) and the UW curriculum, and hold the full text if open"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-bf5a",
+      "detail": "litlfred/folio-assistant: Skill routing: record the skill chosen outside a process"
     },
     {
       "kind": "untriaged",
@@ -166,13 +216,38 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-gg1j",
+      "detail": "litlfred/folio-assistant: Navbar stability gate: never reorder persistent navigation by frequency"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-gux6",
+      "detail": "litlfred/folio-assistant: Library: ingest the propose-then-cull sources"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-gwm4",
+      "detail": "litlfred/folio-assistant: wireframe-design-review BPMN: explicit 'Show candidates in the conversation' task before Call_Choose"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-hrfr",
       "detail": "litlfred/folio-assistant: DPI-H public-comment log watcher: state at the 2026-11-15 owner check-in"
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-igt9",
+      "detail": "litlfred/folio-assistant: Chart lint: flag >5 categorical series, detached legends, stacked areas used for comparison"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-k3vv",
       "detail": "litlfred/folio-assistant: CI speed II (2026-11-05): restarts on main moves, red-main cycle, setup duplication"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-k7rq",
+      "detail": "litlfred/folio-assistant: Wire chunk-capacity into the BPMN tasks that group, compare or report"
     },
     {
       "kind": "untriaged",
@@ -186,6 +261,21 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-mp93",
+      "detail": "litlfred/folio-assistant: Wireframe review: show the candidates before choosing; link to before-after-preview"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-mpi3",
+      "detail": "litlfred/folio-assistant: Chunk capacity: follow-up skills, tools and gates from the Miller / Cowan / graphical-perception sources"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-n1zq",
+      "detail": "litlfred/folio-assistant: Clutter metric (feature congestion) for rendered pages: research spike"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-n6ny",
       "detail": "litlfred/folio-assistant: Project memory: owner rules, facts, to-dos, cards and threads (read first)"
     },
@@ -196,6 +286,16 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-ner6",
+      "detail": "litlfred/folio-assistant: Skill routing: a \"which skill applies?\" lookup tool"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-njpy",
+      "detail": "litlfred/folio-assistant: Gate: a CRDM proposal with wireframes must record chosen.shown before Phase 6"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-no51",
       "detail": "litlfred/folio-assistant: Owner to-do list (things only litlfred can do)"
     },
@@ -203,6 +303,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-nvhg",
       "detail": "litlfred/folio-assistant: TERMINOLOGY / adjudication leg 2: two judges disagree about a mapping (from 2i5f)"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-o2dj",
+      "detail": "litlfred/folio-assistant: Skill routing: routingPatterns is declared and read by nothing"
     },
     {
       "kind": "untriaged",
@@ -221,6 +326,11 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-pw6c",
+      "detail": "litlfred/folio-assistant: QA-report page pattern: grouped checks, common-scale summary rows, delta since last run"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-qc15",
       "detail": "litlfred/folio-assistant: qou coordinator handover 2026-11-15 (tracker qou#7735)"
     },
@@ -228,6 +338,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-r29x",
       "detail": "litlfred/folio-assistant: R29 (PAUSED by owner): todos and sticky notes reference things across KG libraries, as one merged kind"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-sou2",
+      "detail": "litlfred/folio-assistant: Group the ui-core skill list (23) into 3–5 named groups with when-to-use triggers"
     },
     {
       "kind": "untriaged",
@@ -243,6 +358,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-untm",
       "detail": "litlfred/folio-assistant: UNTERM: official UN terminology as translation candidates and glossary QA terms"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-uxdc",
+      "detail": "litlfred/folio-assistant: Skill routing: check every request class reaches a process or a skill"
     },
     {
       "kind": "untriaged",
@@ -266,8 +386,28 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-x9fo",
+      "detail": "litlfred/folio-assistant: Skill routing: check that no two skills claim the same trigger"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-xaa8",
       "detail": "litlfred/folio-assistant: CI speed II (g): owner decision: move the repo under a free GitHub organization for the real merge queue"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-xcgp",
+      "detail": "litlfred/folio-assistant: Gate: same mechanical QA at every boundary (agent, human, merge, publish)"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-yu7c",
+      "detail": "litlfred/folio-assistant: Classification breadth gate for KG and JSON: skill manifests, concern groups, library groups"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-zoxb",
+      "detail": "litlfred/folio-assistant: referenced.json: add a web-publication source variant"
     },
     {
       "kind": "untriaged",
