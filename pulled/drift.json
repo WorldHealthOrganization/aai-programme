@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "summary": {
     "bean-done": 1,
     "bean-scrapped": 0,
@@ -7,7 +7,7 @@
     "broken-link": 0,
     "orphaned": 0,
     "bean-changed": 13,
-    "untriaged": 67
+    "untriaged": 82
   },
   "findings": [
     {
@@ -106,6 +106,16 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-1ec8",
+      "detail": "litlfred/folio-assistant: Superseded branch claude/brave-hawking-511rrx awaits an owner decision: delete or keep"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-1s1i",
+      "detail": "litlfred/folio-assistant: Foreign instances' skill I/O contracts: store their publication $id in source (--write-ids / --check beyond the host)"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-2bs2",
       "detail": "litlfred/folio-assistant: Audit every process against req:propose-and-cull"
     },
@@ -113,6 +123,16 @@
       "kind": "untriaged",
       "bean": "folio-assistant-2cyi",
       "detail": "litlfred/folio-assistant: Triage the 208 existing check:chunk-capacity findings in cat-harness skills and docs"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-4gmb",
+      "detail": "litlfred/folio-assistant: ORPHAN QUEUE BRANCH: cat/cat-harness/merge-queue still says authoritative:true with 0 entries; the queue lives on cat/cat-harness/beans — retire or relabel it (owner decides)"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-4xh5",
+      "detail": "litlfred/folio-assistant: PROV-O held text vs W3C Document License: owner ruling on per-section split and derived summaries"
     },
     {
       "kind": "untriaged",
@@ -143,6 +163,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-8hsl",
       "detail": "litlfred/folio-assistant: Icon familiarity and colour-coding rules in theme-ui-review"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-8k0z",
+      "detail": "litlfred/folio-assistant: QA_REF DRIFT: gen-uml-overview draws qa families from qa-reports@main, so a committed overview can go stale with no commit on main"
     },
     {
       "kind": "untriaged",
@@ -186,6 +211,11 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-d2jo",
+      "detail": "litlfred/folio-assistant: Owner hand-off: send the RA \"actor\" public comment to WHO and file the SMART Base persona issue upstream"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-dkin",
       "detail": "litlfred/folio-assistant: who-iris: L1-ingest the remaining DAKs (TB, HIV, CHUD, PNC, SRV, SMBP, STI) with their per-task annotations"
     },
@@ -198,6 +228,21 @@
       "kind": "untriaged",
       "bean": "folio-assistant-dthl",
       "detail": "litlfred/folio-assistant: DTH handbooks as L2 documents on smart-ra (HRH pilot, PHC, SC, PC, SFP)"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-e59x",
+      "detail": "litlfred/folio-assistant: FHIR-HARNESS: a generic process for generating JSON Schema / JSON-LD from logical models and value sets (owner ruling 2026-10-04, never built)"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-e9hh",
+      "detail": "litlfred/folio-assistant: Verify bootstrap / bootstrap-tools Pages: README.html landing, index.html redirect, non-edit footer"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-ekvw",
+      "detail": "litlfred/folio-assistant: Public-Zod rule: keep the literal *Schema suffix, or require PascalCase? (owner decision)"
     },
     {
       "kind": "untriaged",
@@ -233,6 +278,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-hrfr",
       "detail": "litlfred/folio-assistant: DPI-H public-comment log watcher: state at the 2026-11-15 owner check-in"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-htoe",
+      "detail": "litlfred/folio-assistant: CWA 16408 (GITB): obtain or drop — the one #1614 source never ingested"
     },
     {
       "kind": "untriaged",
@@ -301,6 +351,11 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-nt0b",
+      "detail": "litlfred/folio-assistant: GITATTRIBUTES: the two refusals lost their guard in the split — state correct, test gone"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-nvhg",
       "detail": "litlfred/folio-assistant: TERMINOLOGY / adjudication leg 2: two judges disagree about a mapping (from 2i5f)"
     },
@@ -331,6 +386,11 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-q7sk",
+      "detail": "litlfred/folio-assistant: skill_fetch: the tool description names a `folio-assistant` package that does not exist"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-qc15",
       "detail": "litlfred/folio-assistant: qou coordinator handover 2026-11-15 (tracker qou#7735)"
     },
@@ -353,6 +413,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-t15r",
       "detail": "litlfred/folio-assistant: WHO move T15: smart-ra open issues and PRs copied to WorldHealthOrganization/smart-ra"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-tuig",
+      "detail": "litlfred/folio-assistant: Delete leftover branch fix/standalone-rail-folio-icon-row (PR #2190, closed as superseded)?"
     },
     {
       "kind": "untriaged",
@@ -401,8 +466,18 @@
     },
     {
       "kind": "untriaged",
+      "bean": "folio-assistant-yd7v",
+      "detail": "litlfred/folio-assistant: Handover (session_01Ga3HjmX3ag9vTgZWDSmsFi): 4 loose ends from the Oct 5-6 merge/docs/who-iris round"
+    },
+    {
+      "kind": "untriaged",
       "bean": "folio-assistant-yu7c",
       "detail": "litlfred/folio-assistant: Classification breadth gate for KG and JSON: skill manifests, concern groups, library groups"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "folio-assistant-yul0",
+      "detail": "litlfred/folio-assistant: Handover, session zealous-gates (2026-10-05/06): 18 old remote branches can be deleted, on the owner's word"
     },
     {
       "kind": "untriaged",

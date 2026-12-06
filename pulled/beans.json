@@ -14,8 +14,9 @@
       "state": "ok",
       "branch": "cat/cat-harness/beans",
       "path": "beans/defs",
-      "commit": "65ef6183a36e53864638df85f805b9fb8adf6de3",
-      "count": 1762
+      "commit": "a611f154890a8d1356843c9176176b97cd7f3667",
+      "note": "1 file(s) skipped: front matter does not parse",
+      "count": 1777
     },
     {
       "repo": "litlfred/bootstrap",
@@ -47,7 +48,7 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "1190635e8ee6de1d4c45c6d8aba57e6547214a10",
+      "commit": "3641e0f0d50c074c921017ab540351c1f36229f0",
       "count": 332
     },
     {
@@ -55,14 +56,14 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "a8b9fad8a7b3caf2803cbffb2fd5aa46a4eb172d",
+      "commit": "36f48ee0743c084c4ab8d01662d9d8b262491b6d",
       "count": 206
     },
     {
       "repo": "litlfred/folio-assistant-sci",
       "state": "no-store",
       "branch": "main",
-      "commit": "658cb6c76e46d30c6297a9a4de1e6b2122cd41c3",
+      "commit": "860d8c468e38bb1b617273ac2aed0793f5ee0c9b",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -25093,6 +25094,34 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-1ec8",
+      "title": "Superseded branch claude/brave-hawking-511rrx awaits an owner decision: delete or keep",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:16:23Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-1ec8--superseded-branch-claudebrave-hawking-511rrx-await.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-1s1i",
+      "title": "Foreign instances' skill I/O contracts: store their publication $id in source (--write-ids / --check beyond the host)",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:18:12Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-1s1i--foreign-instances-skill-io-contracts-store-their-p.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-2akf",
       "title": "document-export: pin the Word styling with a reference.docx so the pandoc version cannot change the PDF's pages and lines",
       "status": "completed",
@@ -25227,6 +25256,20 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-4gmb",
+      "title": "ORPHAN QUEUE BRANCH: cat/cat-harness/merge-queue still says authoritative:true with 0 entries; the queue lives on cat/cat-harness/beans — retire or relabel it (owner decides)",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:17:21Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-4gmb--orphan-queue-branch-catcat-harnessmerge-queue-stil.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-4j43",
       "title": "Harness drain 2026-11-02: cat-harness, cat-harness-tools, fhir-harness",
       "status": "completed",
@@ -25241,6 +25284,23 @@
       "archived": false,
       "updated_at": "2026-11-08T13:45:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-4j43--harness-drain-2026-11-02-cat-harness-tools-fhir-harness.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-4xh5",
+      "title": "PROV-O held text vs W3C Document License: owner ruling on per-section split and derived summaries",
+      "status": "draft",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "owner-decision",
+        "licence"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-05T09:21:03Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-4xh5--prov-o-held-text-vs-w3c-document-license-owner-rul.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -25507,6 +25567,20 @@
       "archived": false,
       "updated_at": "2026-12-04T08:10:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-8hsl--icon-familiarity-and-colour-coding-rules-in-theme-ui-review.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-8k0z",
+      "title": "QA_REF DRIFT: gen-uml-overview draws qa families from qa-reports@main, so a committed overview can go stale with no commit on main",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:17:21Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-8k0z--qa-ref-drift-gen-uml-overview-draws-qa-families-fr.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -25889,6 +25963,20 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-d2jo",
+      "title": "Owner hand-off: send the RA \"actor\" public comment to WHO and file the SMART Base persona issue upstream",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:16:25Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-d2jo--owner-hand-off-send-the-ra-actor-public-comment-to.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-djj5",
       "title": "IG bibliographies derived from library/, not a hand-kept references/ directory",
       "status": "completed",
@@ -25997,6 +26085,35 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-e59x",
+      "title": "FHIR-HARNESS: a generic process for generating JSON Schema / JSON-LD from logical models and value sets (owner ruling 2026-10-04, never built)",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:16:36Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-e59x--fhir-harness-a-generic-process-for-generating-json.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-e9hh",
+      "title": "Verify bootstrap / bootstrap-tools Pages: README.html landing, index.html redirect, non-edit footer",
+      "status": "todo",
+      "type": "task",
+      "priority": "low",
+      "parent": "folio-assistant-vuip",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:17:03Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-e9hh--verify-bootstrap-pages-landing-readme-html-redirect-and-footer.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-eaa6",
       "title": "Phase 2: harness close-outs (tools#962, #1299, #400, #1259)",
       "status": "completed",
@@ -26011,6 +26128,20 @@
       "archived": false,
       "updated_at": "2026-11-02T07:15:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-eaa6--harness-drain-close-outs.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-ekvw",
+      "title": "Public-Zod rule: keep the literal *Schema suffix, or require PascalCase? (owner decision)",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:18:12Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-ekvw--public-zod-rule-keep-the-literal-schema-suffix-or.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26375,6 +26506,22 @@
       "archived": false,
       "updated_at": "2026-11-15T18:11:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-hrfr--dpi-h-public-comment-log-watcher-state.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-htoe",
+      "title": "CWA 16408 (GITB): obtain or drop — the one #1614 source never ingested",
+      "status": "draft",
+      "type": "task",
+      "priority": "low",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "owner-decision"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-05T09:21:03Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-htoe--cwa-16408-gitb-obtain-or-drop-the-one-1614-source.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -26887,6 +27034,20 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-nt0b",
+      "title": "GITATTRIBUTES: the two refusals lost their guard in the split — state correct, test gone",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:26:20Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-nt0b--gitattributes-the-two-refusals-lost-their-guard-in.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-nvhg",
       "title": "TERMINOLOGY / adjudication leg 2: two judges disagree about a mapping (from 2i5f)",
       "status": "todo",
@@ -27115,6 +27276,20 @@
       "archived": false,
       "updated_at": "2026-12-04T08:10:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-pw6c--qa-report-page-pattern-grouped-checks-common-scale-summary-r.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-q7sk",
+      "title": "skill_fetch: the tool description names a `folio-assistant` package that does not exist",
+      "status": "todo",
+      "type": "bug",
+      "priority": "low",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T12:00:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-q7sk--skill-fetch-description-names-a-package-that-does.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -27389,6 +27564,20 @@
       "archived": false,
       "updated_at": "2026-11-08T07:07:30Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-tsh9--ci-speed-ii-b-red-main-cycle-from-a-layer-rename-t.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-tuig",
+      "title": "Delete leftover branch fix/standalone-rail-folio-icon-row (PR #2190, closed as superseded)?",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:16:55Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-tuig--delete-leftover-branch-fixstandalone-rail-folio-ic.md"
     },
     {
       "repo": "litlfred/folio-assistant",
@@ -27819,6 +28008,20 @@
     },
     {
       "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-yd7v",
+      "title": "Handover (session_01Ga3HjmX3ag9vTgZWDSmsFi): 4 loose ends from the Oct 5-6 merge/docs/who-iris round",
+      "status": "todo",
+      "type": "task",
+      "priority": "normal",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-05T09:20:30Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-yd7v--handover-session-01ga3hjmx3ag9vtgzwdsmsfi-4-loose.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
       "id": "folio-assistant-yeg4",
       "title": "Shared verified layers cache ref",
       "status": "completed",
@@ -27902,6 +28105,22 @@
       "archived": false,
       "updated_at": "2026-12-04T08:10:00Z",
       "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-yu7c--classification-breadth-gate-for-kg-and-json-skill-manifests-.md"
+    },
+    {
+      "repo": "litlfred/folio-assistant",
+      "id": "folio-assistant-yul0",
+      "title": "Handover, session zealous-gates (2026-10-05/06): 18 old remote branches can be deleted, on the owner's word",
+      "status": "todo",
+      "type": "task",
+      "priority": "low",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [
+        "handover-2026-12-05"
+      ],
+      "archived": false,
+      "updated_at": "2026-12-05T09:30:00Z",
+      "url": "https://github.com/litlfred/folio-assistant/blob/cat/cat-harness/beans/beans/defs/folio-assistant-yul0--handover-session-zealous-gates-delete-18-merged-branches.md"
     },
     {
       "repo": "litlfred/folio-assistant",
