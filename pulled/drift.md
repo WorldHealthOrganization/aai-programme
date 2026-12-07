@@ -1,6 +1,6 @@
 # Bean drift
 
-Checked 2026-12-06: 33 programme issue(s) carrying 35 bean link(s), against 2346 beans from 12 stores. **Bean completed, issue still open: 1; Bean changed since the issue was last touched: 13; Open beans nobody has triaged: 82.**
+Checked 2026-12-07: 33 programme issue(s) carrying 35 bean link(s), against 2346 beans from 12 stores. **Bean completed, issue still open: 1; Bean changed since the issue was last touched: 13; Open beans nobody has triaged: 82.**
 
 Each finding is for a person to act on: change the issue, or record a triage decision in `docs/beans-triage.json`. Nothing here is changed automatically. Run it again by commenting `/check-drift` on any issue.
 
