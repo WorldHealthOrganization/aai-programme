@@ -13,12 +13,12 @@ GitHub issues hold programme status. A bean links to its issue with `issue:`; op
 | [bootstrap](https://github.com/litlfred/bootstrap) | no beans yet | – | – | – | – | – | – |
 | [bootstrap-tools](https://github.com/litlfred/bootstrap-tools) | no beans yet | – | – | – | – | – | – |
 | [cat-harness](https://github.com/litlfred/cat-harness) | `cat/cat-harness/beans` @ `df413d1` (67 bean(s) also kept, more recently, in another store) | 0 | 1 | 0 | 0 | 0 | 1 |
-| [cat-harness-tools](https://github.com/litlfred/cat-harness-tools) | `main` @ `3641e0f` | 2 | 2 | 1 | 322 | 5 | 4 |
-| [folio-assistant-core](https://github.com/litlfred/folio-assistant-core) | `main` @ `7b40fdc` | 0 | 2 | 0 | 197 | 7 | 2 |
+| [cat-harness-tools](https://github.com/litlfred/cat-harness-tools) | `main` @ `581b099` | 2 | 2 | 1 | 322 | 5 | 4 |
+| [folio-assistant-core](https://github.com/litlfred/folio-assistant-core) | `main` @ `7f47685` | 0 | 2 | 0 | 197 | 7 | 2 |
 | [folio-assistant-sci](https://github.com/litlfred/folio-assistant-sci) | no beans yet | – | – | – | – | – | – |
 | [fhir-harness](https://github.com/litlfred/fhir-harness) | no beans yet | – | – | – | – | – | – |
 | [who-iris](https://github.com/litlfred/who-iris) | no beans yet | – | – | – | – | – | – |
-| [smart-ra](https://github.com/litlfred/smart-ra) | `cat/dpi-h-ra/beans` @ `50838e6` | 1 | 0 | 0 | 1 | 0 | 1 |
+| [smart-ra](https://github.com/litlfred/smart-ra) | `cat/dpi-h-ra/beans` @ `1b80bc3` | 2 | 0 | 0 | 1 | 0 | 2 |
 | [dth-hrh](https://github.com/litlfred/dth-hrh) | `cat/dth-hrh/beans` @ `73e2ea0` | 0 | 0 | 0 | 3 | 0 | 0 |
 
 ## Blocked
@@ -176,10 +176,11 @@ GitHub issues hold programme status. A bean links to its issue with `issue:`; op
 | [folio-assistant-pvq4](https://github.com/litlfred/folio-assistant-core/blob/main/beans/defs/folio-assistant-pvq4--review-the-agent-drafted-block-summaries-confirm.md) | todo | normal | task | REVIEW: a person confirms or rejects the agent-drafted block summaries |  |
 | [folio-assistant-supn](https://github.com/litlfred/folio-assistant-core/blob/main/beans/defs/folio-assistant-supn--harness-cards-become-todos-outstanding-work-a-next.md) | todo | normal | task | HARNESS CARDS BECOME TODOS: outstanding work, a next-action recommendation from initialisation state, and health badges |  |
 
-### smart-ra (1 open)
+### smart-ra (2 open)
 
 | Bean | Status | Priority | Type | Title | Issue |
 |---|---|---|---|---|---|
+| [dpi-h-ra-pcrv](https://github.com/litlfred/smart-ra/blob/cat/dpi-h-ra/beans/beans/dpi-h-ra-pcrv--public-comment-review.md) | in-progress | high | milestone | Public Comment Review |  |
 | [dpi-h-ra-szj8](https://github.com/litlfred/smart-ra/blob/cat/dpi-h-ra/beans/beans/dpi-h-ra-szj8--dpi-h-ra-public-review-intake-adjudication-and-pub.md) | in-progress | normal | epic | DPI-H RA public review: intake, adjudication and publication of the revised guidance |  |
 
 ### dth-hrh (0 open)

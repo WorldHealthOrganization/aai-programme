@@ -48,7 +48,7 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "3641e0f0d50c074c921017ab540351c1f36229f0",
+      "commit": "581b09996ae8e55a802f3248e97e64cea38bacae",
       "count": 332
     },
     {
@@ -56,14 +56,14 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "7b40fdc2d98dc18faf2f610c0ab9c8b8af7258da",
+      "commit": "7f4768554ce0bc25959b35f235f02162d28ce2c2",
       "count": 206
     },
     {
       "repo": "litlfred/folio-assistant-sci",
       "state": "no-store",
       "branch": "main",
-      "commit": "860d8c468e38bb1b617273ac2aed0793f5ee0c9b",
+      "commit": "962654f2406b7613ae2635e8fd85ed201060bb31",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -71,7 +71,7 @@
       "repo": "litlfred/fhir-harness",
       "state": "no-store",
       "branch": "main",
-      "commit": "4ff415abed5cdb7168631b38505e74f01b0d5d28",
+      "commit": "eea25b54a5dee586713bbedfe47eea470044fb14",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -88,8 +88,8 @@
       "state": "ok",
       "branch": "cat/dpi-h-ra/beans",
       "path": "beans",
-      "commit": "50838e6a61935861afb2f1fd69237cf787d0db98",
-      "count": 2
+      "commit": "1b80bc3605bfd50e4fad2f8cd5740af31e87b21c",
+      "count": 3
     },
     {
       "repo": "litlfred/dth-hrh",
@@ -36486,16 +36486,31 @@
     },
     {
       "repo": "litlfred/smart-ra",
+      "id": "dpi-h-ra-pcrv",
+      "title": "Public Comment Review",
+      "status": "in-progress",
+      "type": "milestone",
+      "priority": "high",
+      "blocking": [],
+      "blocked_by": [],
+      "tags": [],
+      "archived": false,
+      "updated_at": "2026-12-11T16:40:00Z",
+      "url": "https://github.com/litlfred/smart-ra/blob/cat/dpi-h-ra/beans/beans/dpi-h-ra-pcrv--public-comment-review.md"
+    },
+    {
+      "repo": "litlfred/smart-ra",
       "id": "dpi-h-ra-szj8",
       "title": "DPI-H RA public review: intake, adjudication and publication of the revised guidance",
       "status": "in-progress",
       "type": "epic",
       "priority": "normal",
+      "parent": "dpi-h-ra-pcrv",
       "blocking": [],
       "blocked_by": [],
       "tags": [],
       "archived": false,
-      "updated_at": "2026-10-26T10:10:00Z",
+      "updated_at": "2026-12-11T16:40:00Z",
       "url": "https://github.com/litlfred/smart-ra/blob/cat/dpi-h-ra/beans/beans/dpi-h-ra-szj8--dpi-h-ra-public-review-intake-adjudication-and-pub.md"
     },
     {

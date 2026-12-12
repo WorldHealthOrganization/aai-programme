@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "summary": {
     "bean-done": 1,
     "bean-scrapped": 0,
@@ -7,7 +7,7 @@
     "broken-link": 0,
     "orphaned": 0,
     "bean-changed": 13,
-    "untriaged": 82
+    "untriaged": 83
   },
   "findings": [
     {
@@ -503,6 +503,11 @@
       "kind": "untriaged",
       "bean": "folio-assistant-pvq4",
       "detail": "litlfred/folio-assistant-core: REVIEW: a person confirms or rejects the agent-drafted block summaries"
+    },
+    {
+      "kind": "untriaged",
+      "bean": "dpi-h-ra-pcrv",
+      "detail": "litlfred/smart-ra: Public Comment Review"
     }
   ]
 }
