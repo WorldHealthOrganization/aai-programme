@@ -48,7 +48,7 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "45ba75131b87429c64ac8387ebe56874d3386ae3",
+      "commit": "6cd095db72db4b3ef2454d1ac672b7e3d804dfd9",
       "count": 332
     },
     {
@@ -56,14 +56,14 @@
       "state": "ok",
       "branch": "main",
       "path": "beans/defs",
-      "commit": "fd3bbe539b616f59c92f9acc1bac1e9dd6609183",
+      "commit": "f89d35ee66d20a983741f363e9bc8c2008f4a77b",
       "count": 206
     },
     {
       "repo": "litlfred/folio-assistant-sci",
       "state": "no-store",
       "branch": "main",
-      "commit": "9e2862c8f4a8abffd5364190ff52d44d22cd6d06",
+      "commit": "3b0814f3c077c33a1a22009def91c244e6ad617c",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
@@ -71,7 +71,7 @@
       "repo": "litlfred/fhir-harness",
       "state": "no-store",
       "branch": "main",
-      "commit": "eea25b54a5dee586713bbedfe47eea470044fb14",
+      "commit": "8c2ce76b14ecceda9ed52538a5693f75567ff17e",
       "note": "no bean files (looked in beans/defs, beans)",
       "count": 0
     },
